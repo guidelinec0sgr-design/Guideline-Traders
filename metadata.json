@@ -1,0 +1,6 @@
+{
+  "name": "Guideline Traders",
+  "description": "Premium Hardware, Modular Kitchens, Wardrobe Hardware, and High-Quality Aluminium Doors & Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
